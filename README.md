@@ -53,3 +53,4 @@ test_document_id = drive_helper.create_basic_document("LLM_2024",parent_folder_i
 idx = docs_helper.create_doc_template_header("LLM trends",test_document_id)
 idx = docs_helper.write_text_to_doc(start_index=idx,text=text_to_insert,doc_id=test_document_id)
 ```
+Made with ❤️ by Muhammad Muazzain
